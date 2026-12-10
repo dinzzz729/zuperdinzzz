@@ -2,6 +2,7 @@ import { links } from "../data/links.js";
 
 const list = document.querySelector("#social-links");
 const count = document.querySelector("#link-count");
+const currentYear = document.querySelector("#current-year");
 
 const brandIcons = {
   github: "https://cdn.simpleicons.org/github/FFFFFF",
@@ -71,6 +72,10 @@ function createLinkCard(item) {
   copy.append(title, subtitle);
   link.append(icon, copy, arrow);
   return link;
+}
+
+if (currentYear) {
+  currentYear.textContent = String(new Date().getFullYear());
 }
 
 if (list) {
