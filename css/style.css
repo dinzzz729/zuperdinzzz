@@ -30,7 +30,8 @@ h2 { margin: 0; font-size: .76rem; font-weight: 800; letter-spacing: .12em; text
 .link-card { display: flex; min-height: 78px; align-items: center; gap: 15px; padding: 15px 18px; border: 1px solid var(--line); border-radius: 15px; background: var(--card); color: var(--ink); text-decoration: none; transition: border-color 150ms ease, transform 150ms ease, background-color 150ms ease; }
 .link-card:hover { transform: translateY(-2px); border-color: var(--ink); background: #fff; }
 .link-card:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 3px; }
-.link-icon { display: grid; width: 43px; height: 43px; flex: 0 0 43px; place-items: center; border-radius: 12px; background: var(--ink); color: white; font-size: .72rem; font-weight: 800; letter-spacing: -.04em; }
+.link-icon { display: grid; width: 43px; height: 43px; flex: 0 0 43px; place-items: center; border-radius: 12px; background: var(--ink); color: white; }
+.link-icon img, .link-icon svg { display: block; width: 23px; height: 23px; object-fit: contain; }
 .link-copy { min-width: 0; flex: 1; }
 .link-title { display: block; font-size: .98rem; font-weight: 750; }
 .link-subtitle { display: block; overflow: hidden; margin-top: 4px; color: var(--muted); font-size: .83rem; text-overflow: ellipsis; white-space: nowrap; }

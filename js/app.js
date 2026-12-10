@@ -3,6 +3,41 @@ import { links } from "../data/links.js";
 const list = document.querySelector("#social-links");
 const count = document.querySelector("#link-count");
 
+const brandIcons = {
+  github: "https://cdn.simpleicons.org/github/FFFFFF",
+  youtube: "https://cdn.simpleicons.org/youtube/FFFFFF",
+  tiktok: "https://cdn.simpleicons.org/tiktok/FFFFFF",
+  instagram: "https://cdn.simpleicons.org/instagram/FFFFFF",
+  discord: "https://cdn.simpleicons.org/discord/FFFFFF"
+};
+
+function createLinkIcon(name) {
+  if (name === "globe") {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "1.8");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    svg.innerHTML = '<circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>';
+    return svg;
+  }
+
+  const src = brandIcons[name];
+  if (!src) return document.createTextNode("↗");
+
+  const image = document.createElement("img");
+  image.src = src;
+  image.alt = "";
+  image.width = 24;
+  image.height = 24;
+  image.loading = "lazy";
+  image.decoding = "async";
+  return image;
+}
+
 function createLinkCard(item) {
   const link = document.createElement("a");
   link.className = "link-card";
@@ -14,7 +49,7 @@ function createLinkCard(item) {
   const icon = document.createElement("span");
   icon.className = "link-icon";
   icon.setAttribute("aria-hidden", "true");
-  icon.textContent = item.icon || "↗";
+  icon.append(createLinkIcon(item.icon));
 
   const copy = document.createElement("span");
   copy.className = "link-copy";
