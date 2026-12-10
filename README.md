@@ -1,107 +1,123 @@
-# Personal Page Link-In-Bio
+# Zuperdinzzz — Personal Bio Link
 
-Halaman bio-link pribadi menggunakan HTML, CSS, dan JavaScript murni. Daftar tautan sosial dan foto profil disimpan terpisah agar mudah diperbarui.
+Website **link-in-bio pribadi** yang dibuat menggunakan HTML, CSS, dan JavaScript murni. Proyek ini menampilkan tautan media sosial dengan ikon platform, foto profil, dan halaman yang ringan serta mudah dikustomisasi.
 
-## Struktur folder
+## 🔗 Tautan
+
+| Tujuan | Tautan |
+|---|---|
+| 🌐 Website live | [zuperdinzzz-blue.vercel.app](https://zuperdinzzz-blue.vercel.app) |
+| 📦 Repository | [github.com/zuperdinzzz/zuperdinzzz-bio-link](https://github.com/zuperdinzzz/zuperdinzzz-bio-link) |
+| 👤 Profil GitHub | [github.com/zuperdinzzz](https://github.com/zuperdinzzz) |
+| ▶️ YouTube | [@zuperdinzzz](https://www.youtube.com/@zuperdinzzz) |
+| 🎵 TikTok | [@zuperdinzzz.3](https://www.tiktok.com/@zuperdinzzz.3) |
+| 📸 Instagram | [@zuperdinzzz.3](https://www.instagram.com/zuperdinzzz.3/) |
+| 💬 Discord | [dsc.gg/dinzzz729](https://dsc.gg/dinzzz729) |
+
+## 🚀 Deploy ke Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fzuperdinzzz%2Fzuperdinzzz-bio-link)
+
+Cara deploy:
+
+1. Klik tombol **Deploy with Vercel** di atas.
+2. Login atau hubungkan akun GitHub ke Vercel.
+3. Pilih repository **zuperdinzzz-bio-link**.
+4. Atur konfigurasi proyek:
+   - **Framework Preset:** Other
+   - **Root Directory:** `./`
+   - **Build Command:** kosongkan (tidak diperlukan)
+   - **Output Directory:** `.`
+   - **Install Command:** kosongkan (tidak diperlukan)
+5. Klik **Deploy** dan tunggu proses selesai.
+6. Setelah berhasil, Vercel akan memberikan URL website. Anda juga dapat menghubungkan domain sendiri melalui **Project Settings → Domains**.
+
+### Deployment otomatis
+
+Jika repository sudah terhubung ke Vercel, setiap perubahan yang di-commit ke branch produksi (umumnya `main`) akan memicu deployment baru. Push ke branch lain atau pull request dapat menghasilkan Preview Deployment.
+
+## 🧰 Teknologi
+
+- HTML5
+- CSS3
+- JavaScript (ES Modules)
+- [Simple Icons](https://simpleicons.org/) untuk logo media sosial
+
+Tidak menggunakan framework maupun proses build. Ikon platform dimuat dari CDN Simple Icons, sehingga koneksi internet diperlukan agar logo eksternal dapat tampil.
+
+## 📁 Struktur folder
 
 ```text
-zuperdinzzz/
+zuperdinzzz-bio-link/
 ├── assets/
 │   └── profile/
-│       └── profile.jpg       # Foto profil website
+│       └── profile.jpg       # Foto profil
 ├── css/
-│   └── style.css             # Semua gaya dan tampilan
+│   └── style.css             # Gaya dan tampilan
 ├── data/
-│   └── links.js              # DAFTAR LINK: edit file ini
+│   └── links.js              # Daftar tautan sosial
 ├── html/
 │   └── index.html            # Struktur halaman utama
 ├── js/
-│   └── app.js                # Menampilkan data link ke halaman
-├── index.html                # Pengarah ke halaman /html/
-└── README.md                 # Panduan proyek
+│   └── app.js                # Logika tampilan tautan dan ikon
+├── index.html                # Halaman pengarah
+└── README.md                 # Dokumentasi proyek
 ```
 
-## Mengedit daftar link
+## ✏️ Mengubah tautan media sosial
 
-Semua tautan berada di **`data/links.js`**. Jika hanya ingin mengganti atau menambah tautan sosial, cukup edit file ini. Tidak perlu mengubah HTML, CSS, atau JavaScript.
+Semua data tautan dikelola di **`data/links.js`**. Edit file tersebut untuk mengganti, menambah, atau menghapus tautan.
 
-Contoh satu item:
+Contoh format:
 
 ```js
 {
   title: "YouTube",
   url: "https://www.youtube.com/@username",
   subtitle: "@username · YouTube",
-  icon: "YT"
+  icon: "youtube"
 }
 ```
 
 Properti:
-- `title`: nama layanan yang tampil.
+- `title`: nama platform atau tautan.
 - `url`: alamat tujuan lengkap dengan `https://`.
-- `subtitle`: keterangan kecil di bawah judul.
-- `icon`: teks pendek untuk kotak ikon, misalnya `YT`, `TT`, `IG`, atau `DC`.
+- `subtitle`: keterangan singkat di bawah judul.
+- `icon`: slug ikon Simple Icons, misalnya `github`, `youtube`, `tiktok`, `instagram`, atau `discord`. Gunakan `globe` untuk tautan umum.
 
-### Mengubah link
+Untuk mengedit melalui GitHub: buka folder **data** → **links.js** → klik ikon pensil (**Edit**) → ubah data → **Commit changes**.
 
-1. Buka repository GitHub.
-2. Masuk ke folder **data** dan buka **links.js**.
-3. Klik ikon pensil (**Edit this file**).
-4. Ubah nilai pada item yang diinginkan.
-5. Klik **Commit changes**.
+## 🖼️ Mengganti foto profil
 
-### Menambah link
+1. Siapkan foto baru berformat JPG.
+2. Ganti file **`assets/profile/profile.jpg`** dengan foto baru.
+3. Pertahankan nama dan lokasi file agar foto tetap terbaca.
+4. Commit perubahan ke GitHub.
 
-1. Salin satu objek di dalam array `links`.
-2. Tempel di bawahnya dan beri koma di antara objek.
-3. Ubah `title`, `url`, `subtitle`, dan `icon`.
-4. Simpan dengan **Commit changes**.
+Jika ingin memakai nama atau format lain, sesuaikan juga lokasi gambar pada **`html/index.html`**.
 
-### Menghapus link
+## 🎨 Kustomisasi tampilan
 
-Hapus seluruh objek link yang tidak diperlukan. Pastikan koma antarobjek tetap benar, lalu commit perubahan.
+| File | Fungsi |
+|---|---|
+| `css/style.css` | Warna, font, ukuran, jarak, dan desain |
+| `html/index.html` | Struktur halaman dan teks profil |
+| `js/app.js` | Logika untuk menampilkan kartu tautan dan ikon |
+| `data/links.js` | Data tautan media sosial |
+| `assets/profile/profile.jpg` | Foto profil |
 
-## Mengganti foto profil
+## 💻 Menjalankan secara lokal
 
-Foto profil khusus disimpan di **`assets/profile/profile.jpg`**.
+1. Clone repository:
+   ```bash
+   git clone https://github.com/zuperdinzzz/zuperdinzzz-bio-link.git
+   ```
+2. Masuk ke folder proyek:
+   ```bash
+   cd zuperdinzzz-bio-link
+   ```
+3. Jalankan menggunakan ekstensi Live Server di VS Code atau server lokal statis. Karena JavaScript menggunakan ES Modules, buka melalui server lokal, bukan langsung dengan protokol `file://`.
 
-1. Siapkan foto baru dengan format JPG.
-2. Buka folder **assets/profile/** di repository.
-3. Pilih file **profile.jpg** lalu klik ikon pensil atau unggah file pengganti dengan nama yang sama.
-4. Commit perubahan.
+## 📄 Lisensi
 
-**Penting:** pertahankan nama file `profile.jpg` dan lokasinya agar foto otomatis tampil. Jika ingin menggunakan nama atau format lain, ubah juga atribut `src` pada `html/index.html`.
-
-## Mengubah desain dan isi halaman
-
-- **Warna, ukuran, jarak, dan tampilan:** `css/style.css`.
-- **Struktur halaman dan teks profil:** `html/index.html`.
-- **Cara kartu tautan dibuat:** `js/app.js`.
-- **Isi daftar tautan:** `data/links.js`.
-- **Foto profil:** `assets/profile/profile.jpg`.
-
-## Deploy ke Vercel
-
-<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdinzzz729%2Fzuperdinzzz"><img src="https://vercel.com/button" alt="Deploy with Vercel" /></a>
-
-Klik tombol **Deploy with Vercel** untuk mengimpor repository ini ke akun Vercel.
-
-Pengaturan proyek:
-1. Hubungkan akun GitHub jika diminta dan pilih `dinzzz729/zuperdinzzz`.
-2. **Framework Preset:** Other.
-3. **Root Directory:** `./` (folder utama).
-4. **Build Command:** kosongkan / None.
-5. **Output Directory:** `.` (titik).
-6. Klik **Deploy**.
-
-Website ini statis dan tidak memerlukan framework atau build command. File `index.html` di root mengarahkan pengunjung ke halaman utama di `/html/`.
-
-### Deployment otomatis
-
-Setelah repository terhubung ke Vercel, setiap commit atau merge ke branch produksi (biasanya `main`) akan memicu deployment baru. Perubahan dari pull request atau branch lain dapat menghasilkan Preview Deployment.
-
-## Tautan proyek
-
-- Repository: https://github.com/dinzzz729/zuperdinzzz
-- Profil GitHub: https://github.com/dinzzz729
-- Vercel: https://vercel.com/
+Silakan gunakan proyek ini sebagai referensi dan sesuaikan dengan kebutuhan pribadi. Hormati lisensi masing-masing aset atau layanan pihak ketiga yang digunakan.
