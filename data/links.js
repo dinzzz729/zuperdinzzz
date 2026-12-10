@@ -7,5 +7,5 @@ export const links = [
   { title: "TikTok", url: "https://www.tiktok.com/@zuperdinzzz.3", subtitle: "@zuperdinzzz.3 · TikTok", icon: "tiktok" },
   { title: "Instagram", url: "https://www.instagram.com/zuperdinzzz.3/", subtitle: "@zuperdinzzz.3 · Instagram", icon: "instagram" },
   { title: "Discord", url: "https://dsc.gg/dinzzz729", subtitle: "@zuperdinzzz · Discord", icon: "discord" },
-  { title: "Situs ini", url: "#", subtitle: "@zuperdinzzz · Sumber terbuka di GitHub", icon: "globe" }
+  { title: "Situs ini", url: "#", subtitle: "@zuperdinzzz · Sumber terbuka di GitHub", icon: "linux" }
 ];
