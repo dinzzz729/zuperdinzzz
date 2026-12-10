@@ -154,6 +154,15 @@ Pada blok `:root` di **`css/style.css`**, tersedia variabel:
 
 Ubah satu nilai pada satu waktu agar hasilnya mudah diperiksa. Jangan menghapus tanda titik koma (`;`) di akhir deklarasi CSS.
 
+## 🌗 Tombol mode dark & light
+
+Tombol pergantian tema tersedia di bagian kanan atas halaman, di samping label **Personal page** (pada layar kecil, tombol ikon tetap tampil). Klik tombol untuk berpindah antara **Dark mode** dan **Light mode**. Ikon bulan/matahari ikut berubah dengan animasi singkat.
+
+- Tema pilihan disimpan di browser menggunakan `localStorage`, sehingga tetap digunakan saat halaman dibuka kembali.
+- Saat belum ada pilihan tersimpan, tema mengikuti pengaturan tampilan perangkat.
+- Pengaturan warna kedua tema berada di **`:root`** dan **`:root[data-theme="dark"]`** pada `css/style.css`.
+- Logika tombol, ikon, dan penyimpanan tema berada di `js/app.js`; posisi tombol berada di `html/index.html`.
+
 ## © Tahun otomatis di footer
 
 Tahun pada footer diisi otomatis oleh JavaScript menggunakan `new Date().getFullYear()`. Jadi, tahun akan berganti sendiri setiap memasuki tahun baru tanpa perlu mengedit file setiap tahun. Teks footer dapat diubah di **`html/index.html`**.
