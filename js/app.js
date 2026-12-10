@@ -8,7 +8,8 @@ const brandIcons = {
   youtube: "https://cdn.simpleicons.org/youtube/FFFFFF",
   tiktok: "https://cdn.simpleicons.org/tiktok/FFFFFF",
   instagram: "https://cdn.simpleicons.org/instagram/FFFFFF",
-  discord: "https://cdn.simpleicons.org/discord/FFFFFF"
+  discord: "https://cdn.simpleicons.org/discord/FFFFFF",
+  linux: "https://cdn.simpleicons.org/linux/000000"
 };
 
 function createLinkIcon(name) {
