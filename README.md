@@ -1,4 +1,4 @@
-# Personal Page LinkInBio
+# Personal Page Link-In-Bio
 
 Halaman bio-link pribadi menggunakan HTML, CSS, dan JavaScript murni. Daftar tautan sosial dan foto profil disimpan terpisah agar mudah diperbarui.
 
