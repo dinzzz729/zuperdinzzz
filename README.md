@@ -45,18 +45,21 @@ Tidak menggunakan framework maupun proses build. Ikon platform dimuat dari CDN S
 ```text
 zuperdinzzz-bio-link/
 ├── assets/
+│   ├── background/
+│   │   ├── README.md
+│   │   └── background.jpg  ← gambar background
 │   └── profile/
-│       └── profile.jpg       # Foto profil
+│       └── profile.jpg
 ├── css/
-│   └── style.css             # Gaya dan tampilan
+│   └── style.css
 ├── data/
-│   └── links.js              # Daftar tautan sosial
+│   └── links.js
 ├── html/
-│   └── index.html            # Struktur halaman utama
+│   └── index.html
 ├── js/
-│   └── app.js                # Logika tampilan tautan dan ikon
-├── index.html                # Halaman pengarah
-└── README.md                 # Dokumentasi proyek
+│   └── app.js
+├── index.html
+└── README.md
 ```
 
 ## ✏️ Mengubah nama, tautan, dan keterangan
