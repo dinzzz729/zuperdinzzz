@@ -8,10 +8,14 @@ const themeToggle = document.querySelector("#theme-toggle");
 const themeIcon = document.querySelector("#theme-icon");
 const themeLabel = document.querySelector("#theme-label");
 const themeColor = document.querySelector('meta[name="theme-color"]');
+const profileTypingImage = document.querySelector(".typing-title img");
 
 function applyTheme(theme, animate = false) {
   const isDark = theme === "dark";
   document.documentElement.dataset.theme = theme;
+  if (profileTypingImage) {
+    profileTypingImage.src = profileTypingImage.src.replace(/color=[0-9a-f]{6}/i, `color=${isDark ? "FFFFFF" : "000000"}`);
+  }
   if (themeIcon) {
     themeIcon.textContent = isDark ? "☀" : "☾";
     if (animate) {
