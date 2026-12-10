@@ -95,6 +95,64 @@ Untuk mengedit melalui GitHub: buka folder **`data`** → **`links.js`** → kli
 
 Jika ingin memakai nama atau format lain, sesuaikan juga lokasi gambar pada **`html/index.html`**.
 
+## 🎨 Mengubah background halaman
+
+Anda bisa mengganti warna atau gambar background tanpa mengubah HTML maupun JavaScript. Semua pengaturan tampilan ada di **`css/style.css`**.
+
+### Cara paling mudah: ganti warna background
+
+1. Buka repository di GitHub.
+2. Masuk ke folder **`css`** → buka **`style.css`**.
+3. Klik ikon pensil (**Edit**).
+4. Cari bagian paling atas, yaitu blok `:root`.
+5. Ubah nilai `--page-background` sesuai warna pilihan.
+6. Klik **Commit changes**. Tunggu deployment selesai untuk melihat hasilnya.
+
+Contoh warna:
+
+```css
+:root {
+  --page-background: #f5f4ee; /* krem terang */
+}
+```
+
+Anda bisa mengganti kode warna tersebut, misalnya:
+- `#ffffff` — putih
+- `#000000` — hitam
+- `#f5f4ee` — krem
+- `#eaf2ff` — biru sangat muda
+- `#f1eaff` — ungu sangat muda
+
+### Menggunakan gambar sebagai background
+
+1. Unggah gambar ke folder **`assets/profile/`** (atau buat folder khusus `assets/background/`).
+2. Salin path gambar, misalnya `../assets/background/background.jpg`.
+3. Di file **`css/style.css`**, cari aturan `body`.
+4. Ganti properti `background` menjadi:
+
+```css
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: url("../assets/background/background.jpg") center / cover fixed no-repeat;
+  color: var(--ink);
+}
+```
+
+Pastikan path gambar benar. Untuk menjaga teks tetap mudah dibaca, gunakan gambar yang tidak terlalu ramai atau pilih gambar dengan kontras yang cukup. Jika ingin kembali ke warna polos, gunakan `background: var(--page-background);`.
+
+### Warna lain yang bisa disesuaikan
+
+Pada blok `:root` di **`css/style.css`**, tersedia variabel:
+- `--page-background`: warna latar seluruh halaman.
+- `--ink`: warna teks utama.
+- `--muted`: teks sekunder.
+- `--line`: garis dan border.
+- `--card`: warna kartu tautan.
+- `--accent` dan `--accent-dark`: warna aksen.
+
+Ubah satu nilai pada satu waktu agar hasilnya mudah diperiksa. Jangan menghapus tanda titik koma (`;`) di akhir deklarasi CSS.
+
 ## © Tahun otomatis di footer
 
 Tahun pada footer diisi otomatis oleh JavaScript menggunakan `new Date().getFullYear()`. Jadi, tahun akan berganti sendiri setiap memasuki tahun baru tanpa perlu mengedit file setiap tahun. Teks footer dapat diubah di **`html/index.html`**.
@@ -103,7 +161,7 @@ Tahun pada footer diisi otomatis oleh JavaScript menggunakan `new Date().getFull
 
 | File | Fungsi |
 |---|---|
-| `css/style.css` | Warna, font, ukuran, jarak, dan desain |
+| `css/style.css` | Background, warna, font, ukuran, jarak, dan desain |
 | `html/index.html` | Struktur halaman dan teks profil |
 | `js/app.js` | Logika untuk menampilkan kartu tautan dan ikon |
 | `data/links.js` | Data tautan media sosial |
