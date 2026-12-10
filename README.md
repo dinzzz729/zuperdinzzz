@@ -1,43 +1,104 @@
 # zuperdinzzz
 
-Halaman bio pribadi dengan daftar tautan. Situs ini dibuat dengan HTML dan CSS biasa, jadi bisa diedit tanpa framework.
+Halaman bio-link pribadi dengan HTML, CSS, dan JavaScript murni. Daftar tautan sosial dipisahkan ke satu file agar mudah diperbarui tanpa mengubah desain halaman.
 
-## Cara memakai bio-link
+## Struktur folder
 
-Semua tautan yang tampil di halaman diatur di file index.html, pada bagian nav dengan class links. Untuk mengganti tujuan sebuah tombol:
+```text
+zuperdinzzz/
+├── assets/                 # Gambar, foto profil, dan aset statis
+│   └── fe7bcbd3697ab9ba.jpg
+├── css/
+│   └── style.css           # Semua gaya dan tampilan
+├── data/
+│   └── links.js            # DAFTAR LINK: edit file ini saja
+├── html/
+│   └── index.html          # Struktur halaman utama
+├── js/
+│   └── app.js              # Membaca data link dan membuat kartu
+├── index.html              # Pengarah ke halaman /html/
+└── README.md               # Panduan proyek
+```
 
-1. Buka index.html di editor kode.
-2. Cari elemen tautan yang ingin diubah, misalnya <a href="https://github.com/dinzzz729">GitHub</a>.
-3. Ganti alamat di dalam href dengan alamat tujuan lengkap, termasuk https://. Ubah teks GitHub hanya jika nama tombol juga ingin diganti.
-4. Simpan perubahan dan buka index.html di browser untuk memastikan alamatnya benar.
+## Cara mengedit daftar link
 
-Untuk menambahkan tautan baru, salin satu baris tautan yang sudah ada di dalam daftar, lalu ganti alamat dan teksnya. Hapus atau ubah tautan contoh yang belum digunakan supaya pengunjung tidak diarahkan ke alamat yang keliru. Jangan mengubah nama kelas atau susunan elemen jika hanya ingin mengganti tujuan tautan.
+Semua tautan berada di **`data/links.js`**. Tidak perlu mengubah HTML atau CSS untuk mengganti link.
 
-Foto profil menggunakan elemen gambar di index.html dan file gambar di folder utama repositori. Untuk menggantinya, unggah gambar baru ke folder tersebut, lalu sesuaikan nilai src dengan nama file yang tepat. Sesuaikan juga alt agar menjelaskan foto.
+Contoh format:
+
+```js
+export const links = [
+  {
+    title: "YouTube",
+    url: "https://www.youtube.com/@username",
+    subtitle: "@username · YouTube",
+    icon: "YT"
+  }
+];
+```
+
+Setiap objek memiliki empat properti:
+
+- `title`: nama yang tampil pada kartu.
+- `url`: alamat tujuan lengkap, sertakan `https://`.
+- `subtitle`: keterangan kecil di bawah nama.
+- `icon`: teks singkat untuk ikon, misalnya `YT`, `TT`, `IG`, atau `DC`.
+
+### Mengubah link yang sudah ada
+
+1. Buka repository ini di GitHub.
+2. Masuk ke folder **data**, lalu buka **links.js**.
+3. Klik ikon pensil (**Edit this file**).
+4. Ubah nilai `url`, `title`, `subtitle`, atau `icon` pada link yang ingin diperbarui.
+5. Klik **Commit changes**. Deployment Vercel akan berjalan otomatis setelah perubahan masuk ke branch produksi.
+
+### Menambah link baru
+
+1. Salin satu objek link yang sudah ada di dalam array `links`.
+2. Tempel sebagai objek baru, pisahkan antarobjek dengan koma.
+3. Ganti judul, URL, deskripsi, dan ikon.
+4. Simpan dengan **Commit changes**.
+
+Contoh menambahkan Discord:
+
+```js
+{ title: "Discord", url: "https://dsc.gg/namakamu", subtitle: "Gabung komunitas Discord", icon: "DC" },
+```
+
+### Menghapus link
+
+Hapus seluruh objek link yang tidak ingin ditampilkan, termasuk koma pemisah yang tidak diperlukan. Simpan perubahan.
+
+## Mengubah bagian lain
+
+- **Tampilan/desain:** edit `css/style.css`.
+- **Struktur dan teks halaman:** edit `html/index.html`.
+- **Logika pembuatan kartu link:** edit `js/app.js`.
+- **Foto profil:** ganti file gambar di folder utama (atau pindahkan ke `assets/` dan sesuaikan path pada `html/index.html`).
 
 ## Deploy ke Vercel
 
-Repositori ini adalah situs statis. Tidak perlu framework atau proses build khusus.
+<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdinzzz729%2Fzuperdinzzz"><img src="https://vercel.com/button" alt="Deploy with Vercel" /></a>
 
-### Hubungkan GitHub dan deploy
+Klik tombol **Deploy with Vercel** di atas untuk mengimpor repository ke akun Vercel.
 
-1. Masuk ke Vercel menggunakan akun GitHub yang memiliki akses ke repositori.
-2. Dari dashboard Vercel pilih Add New... lalu Project. Jika proyek sudah pernah dihubungkan, buka proyek yang ada; jika belum, impor repositori dinzzz729/zuperdinzzz.
-3. Pastikan Root Directory menunjuk ke folder utama repositori. Pilih preset Other untuk situs HTML statis.
-4. Biarkan Build Command dan Output Directory pada pengaturan default untuk situs tanpa proses build. Jika Vercel meminta direktori output, gunakan titik (.) agar index.html dan gambar di folder utama ikut dipublikasikan.
-5. Tekan Deploy. Setelah selesai, buka alamat .vercel.app yang ditampilkan Vercel dan periksa halaman serta foto profil.
+Pengaturan proyek:
 
-### Memperbarui situs
+1. Hubungkan akun GitHub jika diminta, lalu pilih repository `dinzzz729/zuperdinzzz`.
+2. **Framework Preset:** Other.
+3. **Root Directory:** `./` (folder utama repository).
+4. **Build Command:** kosongkan / None.
+5. **Output Directory:** `.` (titik).
+6. Klik **Deploy**.
 
-Setelah repositori terhubung, perubahan yang masuk ke branch produksi akan memicu deployment produksi baru. Pull request atau branch lain biasanya mendapat deployment pratinjau. Periksa hasil pratinjau sebelum perubahan digabungkan ke branch produksi.
+Situs menggunakan file statis; tidak memerlukan proses build atau framework. File `index.html` di folder utama akan mengarahkan pengunjung ke halaman `/html/`.
 
-### Menggunakan domain sendiri (opsional)
+### Deployment otomatis
 
-Di proyek Vercel, buka Settings > Domains, masukkan domain, lalu ikuti instruksi DNS yang ditampilkan Vercel pada penyedia domain. Setelah status domain aktif, buka domain tersebut untuk memastikan halaman tampil.
+Setelah repository terhubung, setiap commit atau merge ke branch produksi (umumnya `main`) akan memicu deployment baru. Perubahan dari branch atau pull request lain dapat menghasilkan Preview Deployment.
 
-Untuk langkah resmi, lihat [panduan Git Vercel](https://vercel.com/docs/git) dan [panduan menambahkan domain](https://vercel.com/docs/domains/working-with-domains/add-a-domain).
+## Tautan proyek
 
-## Repositori
-
-- GitHub: https://github.com/dinzzz729
-- Kode sumber: https://github.com/dinzzz729/zuperdinzzz
+- Repository: https://github.com/dinzzz729/zuperdinzzz
+- Profil GitHub: https://github.com/dinzzz729
+- Vercel: https://vercel.com/
