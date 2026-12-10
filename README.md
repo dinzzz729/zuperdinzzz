@@ -9,10 +9,6 @@ Website **link-in-bio pribadi** yang dibuat menggunakan HTML, CSS, dan JavaScrip
 | 🌐 Website live | [zuperdinzzz-blue.vercel.app](https://zuperdinzzz-blue.vercel.app) |
 | 📦 Repository | [github.com/zuperdinzzz/zuperdinzzz-bio-link](https://github.com/zuperdinzzz/zuperdinzzz-bio-link) |
 | 👤 Profil GitHub | [github.com/zuperdinzzz](https://github.com/zuperdinzzz) |
-| ▶️ YouTube | [@zuperdinzzz](https://www.youtube.com/@zuperdinzzz) |
-| 🎵 TikTok | [@zuperdinzzz.3](https://www.tiktok.com/@zuperdinzzz.3) |
-| 📸 Instagram | [@zuperdinzzz.3](https://www.instagram.com/zuperdinzzz.3/) |
-| 💬 Discord | [dsc.gg/dinzzz729](https://dsc.gg/dinzzz729) |
 
 ## 🚀 Deploy ke Vercel
 
