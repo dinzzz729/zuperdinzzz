@@ -1,100 +1,104 @@
 # zuperdinzzz
 
-Halaman bio-link pribadi dengan HTML, CSS, dan JavaScript murni. Daftar tautan sosial dipisahkan ke satu file agar mudah diperbarui tanpa mengubah desain halaman.
+Halaman bio-link pribadi menggunakan HTML, CSS, dan JavaScript murni. Daftar tautan sosial dan foto profil disimpan terpisah agar mudah diperbarui.
 
 ## Struktur folder
 
 ```text
 zuperdinzzz/
-├── fe7bcbd3697ab9ba.jpg    # Foto profil
+├── assets/
+│   └── profile/
+│       └── profile.jpg       # Foto profil website
 ├── css/
-│   └── style.css           # Semua gaya dan tampilan
+│   └── style.css             # Semua gaya dan tampilan
 ├── data/
-│   └── links.js            # DAFTAR LINK: edit file ini saja
+│   └── links.js              # DAFTAR LINK: edit file ini
 ├── html/
-│   └── index.html          # Struktur halaman utama
+│   └── index.html            # Struktur halaman utama
 ├── js/
-│   └── app.js              # Membaca data link dan membuat kartu
-├── index.html              # Pengarah ke halaman /html/
-└── README.md               # Panduan proyek
+│   └── app.js                # Menampilkan data link ke halaman
+├── index.html                # Pengarah ke halaman /html/
+└── README.md                 # Panduan proyek
 ```
 
-## Cara mengedit daftar link
+## Mengedit daftar link
 
-Semua tautan berada di **`data/links.js`**. Tidak perlu mengubah HTML atau CSS untuk mengganti link.
+Semua tautan berada di **`data/links.js`**. Jika hanya ingin mengganti atau menambah tautan sosial, cukup edit file ini. Tidak perlu mengubah HTML, CSS, atau JavaScript.
 
-Contoh format:
+Contoh satu item:
 
 ```js
-export const links = [
-  {
-    title: "YouTube",
-    url: "https://www.youtube.com/@username",
-    subtitle: "@username · YouTube",
-    icon: "YT"
-  }
-];
+{
+  title: "YouTube",
+  url: "https://www.youtube.com/@username",
+  subtitle: "@username · YouTube",
+  icon: "YT"
+}
 ```
 
-Setiap objek memiliki empat properti:
+Properti:
+- `title`: nama layanan yang tampil.
+- `url`: alamat tujuan lengkap dengan `https://`.
+- `subtitle`: keterangan kecil di bawah judul.
+- `icon`: teks pendek untuk kotak ikon, misalnya `YT`, `TT`, `IG`, atau `DC`.
 
-- `title`: nama yang tampil pada kartu.
-- `url`: alamat tujuan lengkap, sertakan `https://`.
-- `subtitle`: keterangan kecil di bawah nama.
-- `icon`: teks singkat untuk ikon, misalnya `YT`, `TT`, `IG`, atau `DC`.
+### Mengubah link
 
-### Mengubah link yang sudah ada
-
-1. Buka repository ini di GitHub.
-2. Masuk ke folder **data**, lalu buka **links.js**.
+1. Buka repository GitHub.
+2. Masuk ke folder **data** dan buka **links.js**.
 3. Klik ikon pensil (**Edit this file**).
-4. Ubah nilai `url`, `title`, `subtitle`, atau `icon` pada link yang ingin diperbarui.
-5. Klik **Commit changes**. Deployment Vercel akan berjalan otomatis setelah perubahan masuk ke branch produksi.
+4. Ubah nilai pada item yang diinginkan.
+5. Klik **Commit changes**.
 
-### Menambah link baru
+### Menambah link
 
-1. Salin satu objek link yang sudah ada di dalam array `links`.
-2. Tempel sebagai objek baru, pisahkan antarobjek dengan koma.
-3. Ganti judul, URL, deskripsi, dan ikon.
+1. Salin satu objek di dalam array `links`.
+2. Tempel di bawahnya dan beri koma di antara objek.
+3. Ubah `title`, `url`, `subtitle`, dan `icon`.
 4. Simpan dengan **Commit changes**.
-
-Contoh menambahkan Discord:
-
-```js
-{ title: "Discord", url: "https://dsc.gg/namakamu", subtitle: "Gabung komunitas Discord", icon: "DC" },
-```
 
 ### Menghapus link
 
-Hapus seluruh objek link yang tidak ingin ditampilkan, termasuk koma pemisah yang tidak diperlukan. Simpan perubahan.
+Hapus seluruh objek link yang tidak diperlukan. Pastikan koma antarobjek tetap benar, lalu commit perubahan.
 
-## Mengubah bagian lain
+## Mengganti foto profil
 
-- **Tampilan/desain:** edit `css/style.css`.
-- **Struktur dan teks halaman:** edit `html/index.html`.
-- **Logika pembuatan kartu link:** edit `js/app.js`.
-- **Foto profil:** ganti `fe7bcbd3697ab9ba.jpg` di folder utama dengan gambar baru. Pertahankan nama file tersebut agar path pada halaman tetap sesuai.
+Foto profil khusus disimpan di **`assets/profile/profile.jpg`**.
+
+1. Siapkan foto baru dengan format JPG.
+2. Buka folder **assets/profile/** di repository.
+3. Pilih file **profile.jpg** lalu klik ikon pensil atau unggah file pengganti dengan nama yang sama.
+4. Commit perubahan.
+
+**Penting:** pertahankan nama file `profile.jpg` dan lokasinya agar foto otomatis tampil. Jika ingin menggunakan nama atau format lain, ubah juga atribut `src` pada `html/index.html`.
+
+## Mengubah desain dan isi halaman
+
+- **Warna, ukuran, jarak, dan tampilan:** `css/style.css`.
+- **Struktur halaman dan teks profil:** `html/index.html`.
+- **Cara kartu tautan dibuat:** `js/app.js`.
+- **Isi daftar tautan:** `data/links.js`.
+- **Foto profil:** `assets/profile/profile.jpg`.
 
 ## Deploy ke Vercel
 
 <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdinzzz729%2Fzuperdinzzz"><img src="https://vercel.com/button" alt="Deploy with Vercel" /></a>
 
-Klik tombol **Deploy with Vercel** di atas untuk mengimpor repository ke akun Vercel.
+Klik tombol **Deploy with Vercel** untuk mengimpor repository ini ke akun Vercel.
 
 Pengaturan proyek:
-
-1. Hubungkan akun GitHub jika diminta, lalu pilih repository `dinzzz729/zuperdinzzz`.
+1. Hubungkan akun GitHub jika diminta dan pilih `dinzzz729/zuperdinzzz`.
 2. **Framework Preset:** Other.
-3. **Root Directory:** `./` (folder utama repository).
+3. **Root Directory:** `./` (folder utama).
 4. **Build Command:** kosongkan / None.
 5. **Output Directory:** `.` (titik).
 6. Klik **Deploy**.
 
-Situs menggunakan file statis; tidak memerlukan proses build atau framework. File `index.html` di folder utama akan mengarahkan pengunjung ke halaman `/html/`.
+Website ini statis dan tidak memerlukan framework atau build command. File `index.html` di root mengarahkan pengunjung ke halaman utama di `/html/`.
 
 ### Deployment otomatis
 
-Setelah repository terhubung, setiap commit atau merge ke branch produksi (umumnya `main`) akan memicu deployment baru. Perubahan dari branch atau pull request lain dapat menghasilkan Preview Deployment.
+Setelah repository terhubung ke Vercel, setiap commit atau merge ke branch produksi (biasanya `main`) akan memicu deployment baru. Perubahan dari pull request atau branch lain dapat menghasilkan Preview Deployment.
 
 ## Tautan proyek
 
