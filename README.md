@@ -8,7 +8,6 @@ Website **link-in-bio pribadi** yang dibuat menggunakan HTML, CSS, dan JavaScrip
 |---|---|
 | 🌐 Website live | [zuperdinzzz-blue.vercel.app](https://zuperdinzzz-blue.vercel.app) |
 | 📦 Repository | [github.com/zuperdinzzz/zuperdinzzz-bio-link](https://github.com/zuperdinzzz/zuperdinzzz-bio-link) |
-| 👤 Profil GitHub | [github.com/zuperdinzzz](https://github.com/zuperdinzzz) |
 
 ## 🚀 Deploy ke Vercel
 
