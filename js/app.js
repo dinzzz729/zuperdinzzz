@@ -9,7 +9,7 @@ const brandIcons = {
   tiktok: "https://cdn.simpleicons.org/tiktok/FFFFFF",
   instagram: "https://cdn.simpleicons.org/instagram/FFFFFF",
   discord: "https://cdn.simpleicons.org/discord/FFFFFF",
-  linux: "https://cdn.simpleicons.org/linux/000000"
+  linux: "https://cdn.simpleicons.org/linux/FFFFFF"
 };
 
 function createLinkIcon(name) {
