@@ -2,10 +2,10 @@
 // Tambahkan objek baru, ubah url, atau hapus objek yang tidak diperlukan.
 // icon adalah teks pendek yang tampil di kotak ikon (contoh: YT, TT, DC).
 export const links = [
-  { title: "GitHub", url: "https://github.com/zuperdinzzz", subtitle: "Github", icon: "GH" },
+  { title: "GitHub", url: "https://github.com/zuperdinzzz", subtitle: "@zuperdinzzz · Github", icon: "GH" },
   { title: "YouTube", url: "https://www.youtube.com/@zuperdinzzz", subtitle: "@zuperdinzzz · YouTube", icon: "YT" },
   { title: "TikTok", url: "https://www.tiktok.com/@zuperdinzzz.3", subtitle: "@zuperdinzzz.3 · TikTok", icon: "TT" },
   { title: "Instagram", url: "https://www.instagram.com/zuperdinzzz.3/", subtitle: "@zuperdinzzz.3 · Instagram", icon: "IG" },
-  { title: "Discord", url: "https://dsc.gg/dinzzz729", subtitle: "Discord", icon: "DC" },
-  { title: "Situs ini", url: "#", subtitle: "Sumber terbuka di GitHub", icon: "WEB" }
+  { title: "Discord", url: "https://dsc.gg/dinzzz729", subtitle: "@zuperdinzzz · Discord", icon: "DC" },
+  { title: "Situs ini", url: "#", subtitle: "@zuperdinzzz · Sumber terbuka di GitHub", icon: "WEB" }
 ];
