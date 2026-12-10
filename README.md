@@ -182,4 +182,6 @@ Tahun pada footer diisi otomatis oleh JavaScript menggunakan `new Date().getFull
 
 ## 📄 Lisensi
 
-Silakan gunakan proyek ini sebagai referensi dan sesuaikan dengan kebutuhan pribadi. Hormati lisensi masing-masing aset atau layanan pihak ketiga yang digunakan.
+Proyek ini dilisensikan di bawah **GNU General Public License v2.0 (GPL-2.0)**. Ketentuan lengkap dapat dibaca pada file [`LICENSE`](./LICENSE) atau [GNU GPL v2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+
+Dengan menggunakan, memodifikasi, atau mendistribusikan proyek ini, pastikan Anda mematuhi ketentuan GPL-2.0. Lisensi aset dan layanan pihak ketiga tetap mengikuti ketentuan masing-masing.
