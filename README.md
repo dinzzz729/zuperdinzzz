@@ -125,21 +125,19 @@ Anda bisa mengganti kode warna tersebut, misalnya:
 
 ### Menggunakan gambar sebagai background
 
-1. Unggah gambar ke folder **`assets/profile/`** (atau buat folder khusus `assets/background/`).
-2. Salin path gambar, misalnya `../assets/background/background.jpg`.
-3. Di file **`css/style.css`**, cari aturan `body`.
-4. Ganti properti `background` menjadi:
+Folder khusus background sudah tersedia di **`assets/background/`**. Anda hanya perlu mengunggah gambar ke folder tersebut.
 
-```css
-body {
-  min-height: 100vh;
-  margin: 0;
-  background: url("../assets/background/background.jpg") center / cover fixed no-repeat;
-  color: var(--ink);
-}
-```
+1. Siapkan gambar landscape (disarankan JPG/JPEG).
+2. Buka folder **`assets/background/`** di repository GitHub.
+3. Klik **Add file → Upload files**, lalu unggah gambar.
+4. Pastikan nama file tepat **`background.jpg`**.
+5. Klik **Commit changes** dan tunggu deployment selesai.
 
-Pastikan path gambar benar. Untuk menjaga teks tetap mudah dibaca, gunakan gambar yang tidak terlalu ramai atau pilih gambar dengan kontras yang cukup. Jika ingin kembali ke warna polos, gunakan `background: var(--page-background);`.
+Website sudah diarahkan untuk membaca gambar dari **`assets/background/background.jpg`** secara otomatis. Anda tidak perlu mengubah HTML atau JavaScript maupun mengedit path CSS setiap kali mengganti gambar.
+
+**Ingin memakai nama file lain?** Edit properti `background-image` pada aturan `body` di **`css/style.css`**, lalu sesuaikan path-nya.
+
+**Jika ingin kembali ke background warna polos:** hapus atau komentari properti `background-image` pada aturan `body`. Warna cadangan tetap diatur melalui `--page-background` pada blok `:root`.
 
 ### Warna lain yang bisa disesuaikan
 
@@ -165,7 +163,7 @@ Tahun pada footer diisi otomatis oleh JavaScript menggunakan `new Date().getFull
 | `html/index.html` | Struktur halaman dan teks profil |
 | `js/app.js` | Logika untuk menampilkan kartu tautan dan ikon |
 | `data/links.js` | Data tautan media sosial |
-| `assets/profile/profile.jpg` | Foto profil |
+| `assets/profile/profile.jpg` | Foto profil |\n| `assets/background/background.jpg` | Gambar background halaman (unggah sendiri) |\n| `assets/background/README.md` | Petunjuk folder background |
 
 ## 💻 Menjalankan secara lokal
 
