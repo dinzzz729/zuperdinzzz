@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
-  --paper: #f5f4ee;
+  /* QUICK CUSTOMIZATION: ubah nilai ini untuk mengganti warna background halaman. */
+  --page-background: #f5f4ee;
   --ink: #17211b;
   --muted: #59655d;
   --line: #d7ddd4;
@@ -12,7 +13,7 @@
   text-rendering: optimizeLegibility;
 }
 * { box-sizing: border-box; }
-body { min-height: 100vh; margin: 0; background: var(--paper); color: var(--ink); }
+body { min-height: 100vh; margin: 0; background: var(--page-background); color: var(--ink); }
 main { width: min(100% - 32px, 640px); margin: 0 auto; padding: 42px 0 30px; }
 .topline { display: flex; align-items: center; justify-content: space-between; padding-bottom: 17px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .topline-mark { color: var(--ink); }
