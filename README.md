@@ -64,28 +64,32 @@ zuperdinzzz-bio-link/
 └── README.md                 # Dokumentasi proyek
 ```
 
-## ✏️ Mengubah tautan media sosial
+## ✏️ Mengubah nama, tautan, dan keterangan
 
-Semua data tautan dikelola di **`data/links.js`**. Edit file tersebut untuk mengganti, menambah, atau menghapus tautan.
+Semua kartu tautan dikelola dari satu tempat, yaitu **`data/links.js`**. Tidak perlu mengubah HTML atau JavaScript untuk mengganti nama akun maupun keterangannya.
 
-Contoh format:
+Contoh satu item tautan:
 
 ```js
 {
   title: "YouTube",
   url: "https://www.youtube.com/@username",
-  subtitle: "@username · YouTube",
+  subtitle: "Video dan konten terbaru",
   icon: "youtube"
 }
 ```
 
 Properti:
-- `title`: nama platform atau tautan.
-- `url`: alamat tujuan lengkap dengan `https://`.
-- `subtitle`: keterangan singkat di bawah judul.
-- `icon`: slug ikon Simple Icons, misalnya `github`, `youtube`, `tiktok`, `instagram`, atau `discord`. Gunakan `globe` untuk tautan umum.
+- `title`: teks judul yang tampil pada kartu, misalnya `YouTube` atau `Portofolio`.
+- `url`: alamat tujuan. Ganti dengan URL akun atau halaman milik Anda.
+- `subtitle`: keterangan kecil di bawah judul. Isi dengan deskripsi singkat sesuai isi akun, bukan harus memakai `@username`.
+- `icon`: nama ikon, misalnya `github`, `youtube`, `tiktok`, `instagram`, `discord`, `linux`, atau `globe` untuk tautan umum.
 
-Untuk mengedit melalui GitHub: buka folder **data** → **links.js** → klik ikon pensil (**Edit**) → ubah data → **Commit changes**.
+**Contoh mengganti nama dan keterangan:** ubah `title` menjadi `Portofolio` dan `subtitle` menjadi `Kumpulan karya desain dan proyek saya`. Ubah juga `url` ke alamat portofolio yang benar.
+
+**Menambah tautan:** salin satu objek `{ ... }` di dalam array `links`, tempel sebagai item baru, lalu pisahkan setiap item dengan koma. **Menghapus tautan:** hapus seluruh objek item tersebut beserta koma yang sesuai.
+
+Untuk mengedit melalui GitHub: buka folder **`data`** → **`links.js`** → klik ikon pensil (**Edit**) → ubah nilai → **Commit changes**. Perubahan akan tampil setelah deployment selesai.
 
 ## 🖼️ Mengganti foto profil
 
@@ -95,6 +99,10 @@ Untuk mengedit melalui GitHub: buka folder **data** → **links.js** → klik ik
 4. Commit perubahan ke GitHub.
 
 Jika ingin memakai nama atau format lain, sesuaikan juga lokasi gambar pada **`html/index.html`**.
+
+## © Tahun otomatis di footer
+
+Tahun pada footer diisi otomatis oleh JavaScript menggunakan `new Date().getFullYear()`. Jadi, tahun akan berganti sendiri setiap memasuki tahun baru tanpa perlu mengedit file setiap tahun. Teks footer dapat diubah di **`html/index.html`**.
 
 ## 🎨 Kustomisasi tampilan
 
