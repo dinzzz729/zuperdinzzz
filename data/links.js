@@ -8,5 +8,5 @@ export const links = [
   { title: "Instagram", url: "https://www.instagram.com/zuperdinzzz.3/", subtitle: "Foto, cerita, dan aktivitas", icon: "instagram" },
   { title: "Discord", url: "https://dsc.gg/dinzzz729", subtitle: "Komunitas dan ruang obrolan", icon: "discord" },
   { title: "Situs ini", url: "#", subtitle: "Website pribadi dan kumpulan tautan", icon: "globe" },
-  { title: "Linux", url: "#", subtitle: "Linux", icon: "linux" }
+  { title: "Linux", url: "#", subtitle: "Sistem operasi sumber terbuka", icon: "linux" }
 ];
