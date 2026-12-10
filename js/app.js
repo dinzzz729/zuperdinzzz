@@ -17,7 +17,7 @@ function applyTheme(theme, animate = false) {
     profileTypingImage.src = profileTypingImage.src.replace(/color=[0-9a-f]{6}/i, `color=${isDark ? "FFFFFF" : "000000"}`);
   }
   if (themeIcon) {
-    themeIcon.textContent = isDark ? "☀" : "☾";
+    themeIcon.textContent = isDark ? "☾" : "☀";
     if (animate) {
       themeIcon.classList.remove("is-changing");
       void themeIcon.offsetWidth;
