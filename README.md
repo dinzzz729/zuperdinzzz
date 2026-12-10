@@ -6,8 +6,7 @@ Halaman bio-link pribadi dengan HTML, CSS, dan JavaScript murni. Daftar tautan s
 
 ```text
 zuperdinzzz/
-├── assets/                 # Gambar, foto profil, dan aset statis
-│   └── fe7bcbd3697ab9ba.jpg
+├── fe7bcbd3697ab9ba.jpg    # Foto profil
 ├── css/
 │   └── style.css           # Semua gaya dan tampilan
 ├── data/
@@ -74,7 +73,7 @@ Hapus seluruh objek link yang tidak ingin ditampilkan, termasuk koma pemisah yan
 - **Tampilan/desain:** edit `css/style.css`.
 - **Struktur dan teks halaman:** edit `html/index.html`.
 - **Logika pembuatan kartu link:** edit `js/app.js`.
-- **Foto profil:** ganti file gambar di folder utama (atau pindahkan ke `assets/` dan sesuaikan path pada `html/index.html`).
+- **Foto profil:** ganti `fe7bcbd3697ab9ba.jpg` di folder utama dengan gambar baru. Pertahankan nama file tersebut agar path pada halaman tetap sesuai.
 
 ## Deploy ke Vercel
 
