@@ -4,6 +4,52 @@ const list = document.querySelector("#social-links");
 const count = document.querySelector("#link-count");
 const currentYear = document.querySelector("#current-year");
 
+const themeToggle = document.querySelector("#theme-toggle");
+const themeIcon = document.querySelector("#theme-icon");
+const themeLabel = document.querySelector("#theme-label");
+const themeColor = document.querySelector('meta[name="theme-color"]');
+
+function applyTheme(theme, animate = false) {
+  const isDark = theme === "dark";
+  document.documentElement.dataset.theme = theme;
+  if (themeIcon) {
+    themeIcon.textContent = isDark ? "☀" : "☾";
+    if (animate) {
+      themeIcon.classList.remove("is-changing");
+      void themeIcon.offsetWidth;
+      themeIcon.classList.add("is-changing");
+    }
+  }
+  if (themeLabel) themeLabel.textContent = isDark ? "Light mode" : "Dark mode";
+  if (themeToggle) {
+    const actionLabel = isDark ? "Aktifkan mode terang" : "Aktifkan mode gelap";
+    themeToggle.setAttribute("aria-label", actionLabel);
+    themeToggle.setAttribute("title", actionLabel);
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+  }
+  if (themeColor) themeColor.setAttribute("content", isDark ? "#101512" : "#f5f4ee");
+}
+
+let savedTheme = null;
+try {
+  savedTheme = localStorage.getItem("zuperdinzzz-theme");
+} catch {
+  // Penyimpanan mungkin dinonaktifkan oleh browser.
+}
+const preferredTheme = window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+applyTheme(savedTheme === "dark" || savedTheme === "light" ? savedTheme : preferredTheme);
+
+themeToggle?.addEventListener("click", () => {
+  const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(nextTheme, true);
+  try {
+    localStorage.setItem("zuperdinzzz-theme", nextTheme);
+  } catch {
+    // Mode tetap berfungsi selama halaman ini terbuka.
+  }
+});
+
+
 const brandIcons = {
   github: "https://cdn.simpleicons.org/github/FFFFFF",
   youtube: "https://cdn.simpleicons.org/youtube/FFFFFF",
