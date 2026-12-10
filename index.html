@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f4ee" />
+  <meta name="description" content="Temukan tautan dan proyek zuperdinzzz." />
+  <title>zuperdinzzz | links</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f4ee;
+      --ink: #17211b;
+      --muted: #59655d;
+      --line: #d7ddd4;
+      --card: #fffefa;
+      --accent: #b7f36b;
+      --accent-dark: #4d6a2d;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    main {
+      width: min(100% - 32px, 640px);
+      margin: 0 auto;
+      padding: 42px 0 30px;
+    }
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 17px;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .topline-mark { color: var(--ink); }
+    .profile {
+      padding: 57px 4px 34px;
+    }
+    .monogram {
+      display: grid;
+      width: 58px;
+      height: 58px;
+      place-items: center;
+      border: 1px solid var(--ink);
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: -.08em;
+    }
+    h1 {
+      margin: 20px 0 9px;
+      font-size: clamp(2.65rem, 12vw, 4.7rem);
+      line-height: .96;
+      letter-spacing: -.075em;
+    }
+    .intro {
+      max-width: 420px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 0 2px 12px;
+    }
+    h2 {
+      margin: 0;
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .count {
+      color: var(--muted);
+      font-size: .8rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .links { display: grid; gap: 10px; }
+    .link-card {
+      display: flex;
+      min-height: 78px;
+      align-items: center;
+      gap: 15px;
+      padding: 15px 18px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: var(--card);
+      color: var(--ink);
+      text-decoration: none;
+      transition: border-color 150ms ease, transform 150ms ease, background-color 150ms ease;
+    }
+    .link-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--ink);
+      background: #fff;
+    }
+    .link-card:focus-visible {
+      outline: 3px solid var(--accent-dark);
+      outline-offset: 3px;
+    }
+    .link-icon {
+      display: grid;
+      width: 43px;
+      height: 43px;
+      flex: 0 0 43px;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--ink);
+      color: white;
+    }
+    .link-icon svg { width: 22px; height: 22px; }
+    .link-copy { min-width: 0; flex: 1; }
+    .link-title { display: block; font-size: .98rem; font-weight: 750; }
+    .link-subtitle {
+      display: block;
+      overflow: hidden;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: .83rem;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .link-arrow {
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+    .note {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 23px 2px 0;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+    .note-mark {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-dark);
+    }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 54px;
+      padding-top: 17px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .75rem;
+    }
+    footer a { color: inherit; text-underline-offset: 3px; }
+    footer a:hover { color: var(--ink); }
+    @media (max-width: 480px) {
+      main { width: min(100% - 26px, 640px); padding-top: 27px; }
+      .profile { padding-top: 45px; }
+      .link-card { min-height: 74px; padding-inline: 14px; }
+      footer { margin-top: 42px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topline" aria-label="Brand">
+      <span class="topline-mark">ZD / LINKS</span>
+      <span>Personal page</span>
+    </div>
+
+    <header class="profile">
+      <div class="monogram" aria-hidden="true">ZD</div>
+      <h1>zuperdinzzz</h1>
+      <p class="intro">Halo, ini tempat untuk menemukan saya dan proyek yang saya bagikan.</p>
+    </header>
+
+    <section aria-labelledby="links-title">
+      <div class="section-head">
+        <h2 id="links-title">Temukan saya</h2>
+        <span class="count">01 / 02</span>
+      </div>
+      <nav class="links" aria-label="Tautan sosial dan proyek">
+        <a class="link-card" href="https://github.com/dinzzz729" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" focusable="false">
+              <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.27 3.2 1.6.1-.72.39-1.2.71-1.48-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.04-1.14 3.04-1.14.61 1.53.23 2.67.12 2.95.71.78 1.14 1.77 1.14 2.99 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.03.76 2.08v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title">GitHub</span>
+            <span class="link-subtitle">@dinzzz729 · proyek dan kode saya</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://github.com/dinzzz729/zuperdinzzz" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M4 5.5h16M4 12h16M4 18.5h16"/><circle cx="8" cy="5.5" r="1.5" fill="#b7f36b"/><circle cx="15" cy="12" r="1.5" fill="#b7f36b"/><circle cx="10" cy="18.5" r="1.5" fill="#b7f36b"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title">Situs ini</span>
+            <span class="link-subtitle">Sumber terbuka di GitHub</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </section>
+
+    <p class="note"><span class="note-mark" aria-hidden="true"></span>Daftar tautan saya, diringkas di satu tempat.</p>
+
+    <footer>
+      <span>© zuperdinzzz</span>
+      <a href="https://github.com/dinzzz729">Dibuat di GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
