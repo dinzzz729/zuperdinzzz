@@ -163,10 +163,6 @@ Tombol pergantian tema tersedia di bagian kanan atas halaman, di samping label *
 - Pengaturan warna kedua tema berada di **`:root`** dan **`:root[data-theme="dark"]`** pada `css/style.css`.
 - Logika tombol, ikon, dan penyimpanan tema berada di `js/app.js`; posisi tombol berada di `html/index.html`.
 
-## © Tahun otomatis di footer
-
-Tahun pada footer diisi otomatis oleh JavaScript menggunakan `new Date().getFullYear()`. Jadi, tahun akan berganti sendiri setiap memasuki tahun baru tanpa perlu mengedit file setiap tahun. Teks footer dapat diubah di **`html/index.html`**.
-
 ## 🎨 Kustomisasi tampilan
 
 | File | Fungsi |
